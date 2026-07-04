@@ -62,21 +62,9 @@
 <br/>
 
 <!-- ===================== 02 · TECH STACK 🌓 ===================== -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec2-night.svg" />
-  <img src="./assets/sec2-day.svg" width="100%" alt="Tech Stack · 기술 스택" />
-</picture>
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=css,figma,git,github,html,java,js,nextjs,notion,react,sass,spring,tailwind,ts&theme=dark&perline=7" />
-    <img src="https://skillicons.dev/icons?i=css,figma,git,github,html,java,js,nextjs,notion,react,sass,spring,tailwind,ts&theme=light&perline=7" alt="Tech stack icons" />
-  </picture>
-  <br/><br/>
-  <sub>🌱 &nbsp;<b>Currently Learning</b> &nbsp;·&nbsp; Java &nbsp;·&nbsp; Spring Boot</sub>
-</div>
 
-<br/>
-<br/>
+<!-- <br/>
+<br/> -->
 
 <!-- ===================== 03 · PROJECTS 🌔 ===================== -->
 <picture>
